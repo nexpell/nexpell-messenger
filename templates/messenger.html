@@ -1,0 +1,77 @@
+<!-- messenger_head -->
+<div class="head-boxes {class}">
+    <span class="head-boxes-head">{title}</span>
+    <h2 class="head-h2">
+        <span class="head-boxes-title">{title}</span>
+    </h2>
+    <p class="head-boxes-foot">{subtitle}</p>
+</div>
+<!-- END -->
+<!-- messenger_login_required -->
+<div class="container py-4">
+  <div class="alert alert-info" role="alert">
+    <h3 class="alert-heading h5 mb-2">{login_required_title}</h3>
+    <p class="mb-0">{login_required}</p>
+    <p class="small mb-0 mt-2">{login_redirect_hint}</p>
+  </div>
+</div>
+<script>
+  window.setTimeout(function () {
+    window.location.href = "{redirect_url}";
+  }, {redirect_delay});
+</script>
+<!-- END -->
+<!-- messenger_content -->
+<div class="container py-4 messenger-shell">
+  <script>
+    window.nxMessengerLang = {js_lang};
+  </script>
+  <div class="card messenger-page-card">
+    <div class="card-body p-4 p-lg-5">
+      <div class="row g-4">
+        <div class="col-12 col-lg-4">
+          <div id="chat-users"></div>
+
+          <div class="card mb-3 messenger-card messenger-start-card">
+            <div class="card-header">
+              <span class="messenger-card-title">{start_chat}</span>
+            </div>
+            <div class="card-body">
+              <select id="user-select" class="form-select">
+                <option value="">{select_user}</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="card messenger-card messenger-user-card">
+            <div class="card-header">
+              <span class="messenger-card-title">{chats}</span>
+            </div>
+            <div class="list-group list-group-flush" id="user-list">
+              <!-- Benutzer werden hier eingefuegt -->
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-8">
+          <div class="card messenger-card messenger-chat-card">
+            <div class="card-header messenger-chat-header">
+              <div>
+                <span class="messenger-card-title" id="chat-header">{chat}</span>
+                <div class="small text-muted">{chat_hint}</div>
+              </div>
+            </div>
+            <div class="card-body" id="chat-window">
+              <!-- Nachrichten werden hier eingefuegt -->
+            </div>
+            <div class="card-footer messenger-compose">
+              <input type="text" id="chat-input" class="form-control" placeholder="{message_placeholder}">
+              <button id="send-btn" class="btn btn-primary">{send}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END -->
