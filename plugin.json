@@ -1,8 +1,0 @@
-{
-    "name": "Messenger",
-    "slug": "messenger",
-    "version": "1.0.0",
-    "author": "Nexpell",
-    "description": "Private messaging system",
-    "api_version": 1
-}
